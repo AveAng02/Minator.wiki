@@ -10,6 +10,7 @@
 
 
 # Physics simulation books to refer
+* [Computational Physics by J. M. Thijssen](http://online.kottakkalfarookcollege.edu.in:8001/jspui/bitstream/123456789/4071/1/Computational%20Physics%20-%20Thijssen%2C%20Jos_5399.pdf)
 * [Numerical Recipes: The Art of Scientific Computing](https://e-maxx.ru/bookz/files/numerical_recipes.pdf)
 * [Game Physics Engine Development: How to Build a Robust Commercial-Grade Physics Engine for Your Game](http://www.r-5.org/files/books/computers/algo-list/realtime-3d/Ian_Millington-Game_Physics_Engine_Development-EN.pdf)
 

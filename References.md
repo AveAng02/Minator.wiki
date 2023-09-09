@@ -6,3 +6,11 @@
 
 # Physics simulation books to refer
 * [Numerical Recipes: The Art of Scientific Computing](https://e-maxx.ru/bookz/files/numerical_recipes.pdf)
+* [Game Physics Engine Development: How to Build a Robust Commercial-Grade Physics Engine for Your Game](http://www.r-5.org/files/books/computers/algo-list/realtime-3d/Ian_Millington-Game_Physics_Engine_Development-EN.pdf)
+
+
+# Computational Fluid Dynamics 
+* 
+
+
+

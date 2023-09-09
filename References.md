@@ -1,3 +1,7 @@
+# CPP references
+* [CPP core guidelines](https://isocpp.github.io/CppCoreGuidelines/CppCoreGuidelines)
+
+
 # Physics simulation blogs
 * [1-an-introduction-to-rigid-body-dynamics](https://www.toptal.com/game/video-game-physics-part-i-an-introduction-to-rigid-body-dynamics)
 * [2-collision-detection-for-solid-objects](https://www.toptal.com/game/video-game-physics-part-ii-collision-detection-for-solid-objects)
@@ -8,9 +12,25 @@
 * [Numerical Recipes: The Art of Scientific Computing](https://e-maxx.ru/bookz/files/numerical_recipes.pdf)
 * [Game Physics Engine Development: How to Build a Robust Commercial-Grade Physics Engine for Your Game](http://www.r-5.org/files/books/computers/algo-list/realtime-3d/Ian_Millington-Game_Physics_Engine_Development-EN.pdf)
 
+* ## Computational Fluid Dynamics 
 
-# Computational Fluid Dynamics 
-* 
+
+* ## Computational Aerodynamics simulation
+
+
+* ## Computational Propulsion simulation 
+
+
+* ## Computational Modeling and Data Analysis 
+
+
+* ## Feedback Control Systems Simulation
+
+
+
+
+
+
 
 
 

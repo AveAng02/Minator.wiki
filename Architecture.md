@@ -1,0 +1,1 @@
+This page displays the current architecture of the software.

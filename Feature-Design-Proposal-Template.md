@@ -1,0 +1,1 @@
+This wiki page contains the standard design template that will be the bare minimum to be defined before any feature is implemented. 

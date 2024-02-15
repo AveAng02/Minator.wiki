@@ -9,13 +9,16 @@
 * https://9702-physics.blogspot.com/p/simulations.html
 
 
-# Physics simulation books to refer
+# Physics simulation books to reference 
 * [Computational Physics by J. M. Thijssen](http://online.kottakkalfarookcollege.edu.in:8001/jspui/bitstream/123456789/4071/1/Computational%20Physics%20-%20Thijssen%2C%20Jos_5399.pdf)
 * [Numerical Recipes: The Art of Scientific Computing](https://e-maxx.ru/bookz/files/numerical_recipes.pdf)
 * [Game Physics Engine Development: How to Build a Robust Commercial-Grade Physics Engine for Your Game](http://www.r-5.org/files/books/computers/algo-list/realtime-3d/Ian_Millington-Game_Physics_Engine_Development-EN.pdf)
 
 * ## Computational Fluid Dynamics 
-
+   * [Jos Stam - Real Time Fluid Dynamics for Games](http://graphics.cs.cmu.edu/nsp/course/15-464/Fall09/papers/StamFluidforGames.pdf)
+   * [But How DO Fluid Simulations Work?](https://www.youtube.com/watch?v=qsYE1wMEMPA)
+   * [How to write an Eulerian fluid simulator with 200 lines of code](https://www.youtube.com/watch?v=iKAVRgIrUOU)
+   * [Coding Adventure: Simulating Fluids](https://www.youtube.com/watch?v=rSKMYc1CQHE&t=1313s)
 
 * ## Computational Aerodynamics simulation
 

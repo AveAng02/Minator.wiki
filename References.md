@@ -11,7 +11,7 @@
 
 # Physics simulation books and references
 * [Separating Axis Theorem Wiki](https://en.wikipedia.org/wiki/Hyperplane_separation_theorem) [Video](https://www.youtube.com/watch?v=dn0hUgsok9M)
-* [GJK Algorithm](https://en.wikipedia.org/wiki/Gilbert%E2%80%93Johnson%E2%80%93Keerthi_distance_algorithm)
+* [GJK Algorithm](https://en.wikipedia.org/wiki/Gilbert%E2%80%93Johnson%E2%80%93Keerthi_distance_algorithm) [Video](https://www.youtube.com/watch?v=ajv46BSqcK4)
 * [Winter Dev Articles](https://winter.dev/)
 * [ Physically Based Modeling: Principles and Practice](http://www.cs.cmu.edu/~baraff/sigcourse/index.html)
 * [Computational Physics by J. M. Thijssen](http://online.kottakkalfarookcollege.edu.in:8001/jspui/bitstream/123456789/4071/1/Computational%20Physics%20-%20Thijssen%2C%20Jos_5399.pdf)

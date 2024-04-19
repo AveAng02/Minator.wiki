@@ -9,6 +9,13 @@
 * https://9702-physics.blogspot.com/p/simulations.html
 
 
+# Reference Engines
+* ## [Gromacs](https://manual.gromacs.org/current/index.html)
+    * https://manual.gromacs.org/current/dev-manual/index.html
+    * https://manual.gromacs.org/current/reference-manual/index.html
+
+
+
 # Physics simulation books and references
 * [Separating Axis Theorem Wiki](https://en.wikipedia.org/wiki/Hyperplane_separation_theorem) [Video](https://www.youtube.com/watch?v=dn0hUgsok9M)
 * [GJK Algorithm](https://en.wikipedia.org/wiki/Gilbert%E2%80%93Johnson%E2%80%93Keerthi_distance_algorithm) [Video](https://www.youtube.com/watch?v=ajv46BSqcK4)

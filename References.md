@@ -7,6 +7,7 @@
 * [2-collision-detection-for-solid-objects](https://www.toptal.com/game/video-game-physics-part-ii-collision-detection-for-solid-objects)
 * [3-constrained-rigid-body-simulation](https://www.toptal.com/game/video-game-physics-part-iii-constrained-rigid-body-simulation)
 * https://9702-physics.blogspot.com/p/simulations.html
+* [Physx Blog](https://gameworksdocs.nvidia.com/PhysX/4.1/documentation/physxguide/Manual/Index.html)
 
 
 # Reference Engines
